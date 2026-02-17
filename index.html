@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bibekis® | Pure. Spiritual. Authentic.</title>
+    <meta name="description" content="India's most trusted A2 Desi Ghee brand. Prepared by Amritdhaari Singhs.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@1,500&display=swap" rel="stylesheet">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                        serif: ['"Playfair Display"', 'serif'],
+                    },
+                    colors: {
+                        brand: {
+                            gold: '#B45309',    /* Deep Rich Gold/Orange */
+                            lightGold: '#FFF7ED',
+                            green: '#15803D',   /* Trust Green */
+                            dark: '#111827',    /* Soft Black */
+                            cream: '#FDFBF7'    /* Premium Background */
+                        }
+                    },
+                    boxShadow: {
+                        'card': '0 4px 6px -1px rgba(0, 0, 0, 0.02), 0 2px 4px -1px rgba(0, 0, 0, 0.02)',
+                        'hover': '0 20px 25px -5px rgba(0, 0, 0, 0.05), 0 10px 10px -5px rgba(0, 0, 0, 0.01)',
+                        'glow': '0 0 15px rgba(180, 83, 9, 0.2)'
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Custom Polish */
+        body {
+            background-color: #FDFBF7;
+            color: #111827;
+        }
+        
+        /* Smooth Gradient Text */
+        .text-gradient {
+            background: linear-gradient(135deg, #B45309 0%, #D97706 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        /* Glass Effect */
+        .glass-nav {
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid rgba(0,0,0,0.05);
+        }
+
+        /* Button Hover Animation */
+        .btn-bounce:hover {
+            transform: translateY(-2px);
+        }
+
+        /* Hide Scrollbar for carousels */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <div class="bg-brand-dark text-white text-[11px] font-bold tracking-wide py-2.5 overflow-hidden relative">
+        <div class="flex justify-center items-center gap-2 animate-pulse">
+            <span>✨ Festive Sale Live: Flat 15% OFF on Combo Packs</span>
+            <span class="w-1 h-1 bg-white rounded-full mx-2"></span>
+            <span>Use Code: PURITY15</span>
+        </div>
+    </div>
+
+    <nav class="glass-nav sticky top-0 z-50 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            
+            <button class="lg:hidden text-gray-700">
+                <i data-lucide="menu" class="w-6 h-6"></i>
+            </button>
+
+            <a href="#" class="flex flex-col items-center lg:items-start group">
+                <span class="font-serif italic text-2xl font-bold text-brand-dark leading-none group-hover:text-brand-gold transition">Bibekis<span class="text-brand-gold text-3xl">.</span></span>
+                <span class="text-[9px] uppercase tracking-[0.3em] text-gray-400 font-bold group-hover:text-brand-gold transition">Heritage Foods</span>
+            </a>
+
+            <div class="hidden lg:flex items-center gap-8 text-sm font-medium text-gray-600">
+                <a href="#shop" class="hover:text-brand-gold transition">Shop Ghee</a>
+                <a href="#process" class="hover:text-brand-gold transition">Our Process</a>
+                <a href="#reviews" class="hover:text-brand-gold transition">Reviews</a>
+                <a href="#about" class="hover:text-brand-gold transition">Why Us?</a>
+            </div>
+
+            <div class="flex items-center gap-6">
+                <div class="hidden lg:block relative">
+                    <input type="text" placeholder="Search..." class="bg-gray-100/50 border border-gray-200 rounded-full py-2 pl-4 pr-10 text-sm focus:outline-none focus:border-brand-gold focus:bg-white transition w-48">
+                    <i data-lucide="search" class="w-4 h-4 text-gray-400 absolute right-3 top-2.5"></i>
+                </div>
+                <a href="#" class="relative group">
+                    <div class="p-2 bg-gray-100 rounded-full group-hover:bg-brand-lightGold transition">
+                        <i data-lucide="shopping-bag" class="w-5 h-5 text-gray-700 group-hover:text-brand-gold"></i>
+                    </div>
+                    <span class="absolute -top-1 -right-1 bg-brand-gold text-white text-[10px] w-4 h-4 rounded-full flex items-center justify-center font-bold border-2 border-white">2</span>
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <section class="pt-12 pb-16 lg:pt-20 lg:pb-24">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-12 lg:gap-20 items-center">
+                
+                <div data-aos="fade-right">
+                    <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-brand-lightGold border border-brand-gold/20 text-brand-gold text-xs font-bold uppercase tracking-wider mb-6">
+                        <i data-lucide="award" class="w-3 h-3"></i> Certified Authentic A2
+                    </div>
+                    
+                    <h1 class="text-4xl lg:text-6xl font-extrabold text-brand-dark leading-[1.1] mb-6">
+                        Golden. Granular. <br>
+                        <span class="text-gradient font-serif italic pr-2">Spiritual.</span>
+                    </h1>
+                    
+                    <p class="text-lg text-gray-500 mb-8 leading-relaxed max-w-lg">
+                        Experience the divine aroma of Ghee hand-churned by Amritdhaari Singhs. 
+                        No machines, no shortcuts—just the traditional Bilona method and pure devotion.
+                    </p>
+
+                    <div class="grid grid-cols-3 gap-6 mb-10 border-l-4 border-brand-gold/20 pl-6">
+                        <div>
+                            <p class="text-2xl font-bold text-brand-dark">15k+</p>
+                            <p class="text-xs text-gray-500 font-medium uppercase">Happy Families</p>
+                        </div>
+                        <div>
+                            <p class="text-2xl font-bold text-brand-dark">100%</p>
+                            <p class="text-xs text-gray-500 font-medium uppercase">Lab Tested</p>
+                        </div>
+                        <div>
+                            <p class="text-2xl font-bold text-brand-dark">4.9</p>
+                            <p class="text-xs text-gray-500 font-medium uppercase">Star Rating</p>
+                        </div>
+                    </div>
+
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <a href="#shop" class="bg-brand-gold hover:bg-orange-700 text-white px-8 py-4 rounded-xl font-bold text-lg shadow-glow transition btn-bounce text-center">
+                            Shop Now
+                        </a>
+                        <a href="#process" class="flex items-center justify-center gap-2 px-8 py-4 rounded-xl font-bold text-brand-dark hover:bg-gray-100 transition border border-gray-200">
+                            <i data-lucide="play-circle" class="w-5 h-5"></i> Watch Making
+                        </a>
+                    </div>
+                </div>
+
+                <div class="relative" data-aos="fade-left">
+                    <div class="absolute inset-0 bg-brand-gold/5 rounded-full blur-3xl transform scale-90"></div>
+                    <img src="https://img.freepik.com/free-photo/delicious-food-children-top-view_23-2149512834.jpg" 
+                         alt="Bibekis Ghee" 
+                         class="relative z-10 w-full rounded-[2rem] shadow-2xl rotate-2 hover:rotate-0 transition duration-700 object-cover aspect-[4/5]">
+                    
+                    <div class="absolute bottom-10 -left-6 bg-white p-4 rounded-xl shadow-xl flex items-center gap-4 z-20 animate-bounce" style="animation-duration: 3s;">
+                        <div class="bg-green-100 p-2 rounded-full">
+                            <i data-lucide="shield-check" class="w-6 h-6 text-brand-green"></i>
+                        </div>
+                        <div>
+                            <p class="text-xs text-gray-500 font-bold uppercase">Purity Guarantee</p>
+                            <p class="text-sm font-bold text-brand-dark">No Palm Oil</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="border-y border-gray-100 bg-white">
+        <div class="max-w-7xl mx-auto px-4 py-8">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+                <div class="flex items-center gap-3 justify-center md:justify-start grayscale hover:grayscale-0 transition opacity-70 hover:opacity-100">
+                    <img src="https://i0.wp.com/tap-a-gain.com/wp-content/uploads/2024/04/FSSAI-Logo.png" alt="FSSAI" class="h-8">
+                    <span class="text-xs font-bold text-gray-500">Lic. 1234567890</span>
+                </div>
+                <div class="flex items-center gap-3 justify-center md:justify-start opacity-70 hover:opacity-100 transition">
+                    <div class="w-10 h-10 rounded-full bg-blue-50 flex items-center justify-center text-blue-600"><i data-lucide="truck" class="w-5 h-5"></i></div>
+                    <div>
+                        <p class="text-xs font-bold text-gray-900">Free Shipping</p>
+                        <p class="text-[10px] text-gray-500">On orders ₹999+</p>
+                    </div>
+                </div>
+                <div class="flex items-center gap-3 justify-center md:justify-start opacity-70 hover:opacity-100 transition">
+                    <div class="w-10 h-10 rounded-full bg-green-50 flex items-center justify-center text-brand-green"><i data-lucide="leaf" class="w-5 h-5"></i></div>
+                    <div>
+                        <p class="text-xs font-bold text-gray-900">100% Natural</p>
+                        <p class="text-[10px] text-gray-500">Zero Preservatives</p>
+                    </div>
+                </div>
+                <div class="flex items-center gap-3 justify-center md:justify-start opacity-70 hover:opacity-100 transition">
+                    <div class="w-10 h-10 rounded-full bg-orange-50 flex items-center justify-center text-brand-gold"><i data-lucide="badge-indian-rupee" class="w-5 h-5"></i></div>
+                    <div>
+                        <p class="text-xs font-bold text-gray-900">COD Available</p>
+                        <p class="text-[10px] text-gray-500">Pay on Delivery</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="shop" class="py-20 lg:py-28 bg-white relative overflow-hidden">
+        <div class="absolute top-0 right-0 w-1/3 h-full bg-brand-lightGold/50 skew-x-12"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="bg-white rounded-3xl shadow-2xl overflow-hidden border border-gray-100">
+                <div class="grid lg:grid-cols-2">
+                    
+                    <div class="bg-gray-50 p-8 lg:p-12 flex flex-col justify-center items-center relative">
+                        <span class="absolute top-6 left-6 bg-brand-dark text-white text-[10px] font-bold px-3 py-1 rounded tracking-widest uppercase">Signature Batch</span>
+                        <img src="https://img.freepik.com/free-photo/high-angle-jar-with-baby-food_23-2149512832.jpg" 
+                             class="w-3/4 object-cover rounded-2xl shadow-lg mb-8 hover:scale-105 transition duration-500 cursor-pointer">
+                        <div class="flex gap-4">
+                            <button class="w-16 h-16 rounded-lg border-2 border-brand-gold overflow-hidden p-1 bg-white">
+                                <img src="https://img.freepik.com/free-photo/high-angle-jar-with-baby-food_23-2149512832.jpg?" class="w-full h-full object-cover rounded">
+                            </button>
+                            <button class="w-16 h-16 rounded-lg border border-gray-200 overflow-hidden p-1 bg-white hover:border-gray-400">
+                                <img src="https://img.freepik.com/free-photo/close-up-view-delicious-asian-food-concept_23-2148773746.jpg" class="w-full h-full object-cover rounded">
+                            </button>
+                             <button class="w-16 h-16 rounded-lg border border-gray-200 overflow-hidden p-1 bg-white hover:border-gray-400">
+                                <img src="https://img.freepik.com/free-photo/side-view-piti-clay-pot-with-deep-plate-green-onions-human-hand-spoon-copper-tray-restaurant_176474-3182.jpg" class="w-full h-full object-cover rounded">
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="p-8 lg:p-12 flex flex-col justify-center">
+                        <div class="flex items-center gap-2 mb-2">
+                            <div class="flex text-brand-gold"><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i></div>
+                            <span class="text-sm font-semibold text-gray-500">(1,240 Reviews)</span>
+                        </div>
+                        
+                        <h2 class="text-3xl lg:text-4xl font-bold text-brand-dark mb-4">Bibekis® A2 Bilona Ghee</h2>
+                        <p class="text-gray-500 mb-8 leading-relaxed">
+                            A superfood for your family. Rich in Omega-3, vitamins, and healthy fats. 
+                            Prepared with "Bibek" (strict hygiene and spirituality).
+                        </p>
+
+                        <div class="flex items-end gap-3 mb-8 pb-8 border-b border-gray-100">
+                            <span class="text-4xl font-bold text-brand-gold">₹899</span>
+                            <span class="text-xl text-gray-400 line-through mb-1">₹1,199</span>
+                            <span class="bg-green-100 text-brand-green text-xs font-bold px-2 py-1 rounded mb-2">SAVE ₹300</span>
+                        </div>
+
+                        <div class="mb-8">
+                            <label class="text-xs font-bold uppercase text-gray-400 mb-3 block">Choose Size</label>
+                            <div class="grid grid-cols-2 gap-4">
+                                <button class="border-2 border-brand-gold bg-brand-lightGold text-brand-gold font-bold py-3 rounded-xl flex items-center justify-center gap-2 relative">
+                                    500 ML <i data-lucide="check-circle" class="w-4 h-4"></i>
+                                    <span class="absolute -top-2.5 bg-brand-dark text-white text-[9px] px-2 py-0.5 rounded-full">POPULAR</span>
+                                </button>
+                                <button class="border border-gray-200 text-gray-500 font-semibold py-3 rounded-xl hover:border-gray-400 transition">
+                                    1 Litre
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="flex gap-4 mb-6">
+                            <div class="w-32 border border-gray-200 rounded-xl flex items-center justify-between px-4">
+                                <button class="text-gray-400 hover:text-brand-dark text-xl">-</button>
+                                <span class="font-bold text-brand-dark">1</span>
+                                <button class="text-gray-400 hover:text-brand-dark text-xl">+</button>
+                            </div>
+                            <button class="flex-1 bg-brand-gold hover:bg-orange-700 text-white font-bold py-4 rounded-xl shadow-glow transition transform active:scale-95 flex items-center justify-center gap-2">
+                                Add to Cart <i data-lucide="shopping-bag" class="w-5 h-5"></i>
+                            </button>
+                        </div>
+
+                        <p class="text-xs text-gray-500 flex items-center gap-2">
+                            <i data-lucide="truck" class="w-4 h-4 text-green-600"></i> Usually dispatched in 24 hours.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="process" class="py-20 bg-brand-dark text-white relative overflow-hidden">
+        <div class="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/cubes.png')] opacity-5"></div>
+        <div class="max-w-7xl mx-auto px-4 relative z-10 text-center">
+            <h2 class="text-3xl lg:text-5xl font-bold mb-4 font-serif text-brand-gold">The Art of Bilona</h2>
+            <p class="text-gray-400 max-w-2xl mx-auto mb-16">
+                A 3,000-year-old method preserved by our family. We don't use cream separators. 
+                We use patience.
+            </p>
+
+            <div class="grid md:grid-cols-4 gap-8">
+                <div class="group" data-aos="fade-up" data-aos-delay="100">
+                    <div class="w-20 h-20 mx-auto bg-white/10 rounded-full flex items-center justify-center mb-6 group-hover:bg-brand-gold transition duration-500">
+                        <i data-lucide="milk" class="w-8 h-8"></i>
+                    </div>
+                    <h3 class="font-bold text-lg mb-2">1. A2 Milk</h3>
+                    <p class="text-sm text-gray-400">Sourced from free-grazing indigenous cows.</p>
+                </div>
+                <div class="group" data-aos="fade-up" data-aos-delay="200">
+                    <div class="w-20 h-20 mx-auto bg-white/10 rounded-full flex items-center justify-center mb-6 group-hover:bg-brand-gold transition duration-500">
+                        <i data-lucide="thermometer-sun" class="w-8 h-8"></i>
+                    </div>
+                    <h3 class="font-bold text-lg mb-2">2. Curd Culture</h3>
+                    <p class="text-sm text-gray-400">Milk is boiled and set to curd in clay pots.</p>
+                </div>
+                <div class="group" data-aos="fade-up" data-aos-delay="300">
+                    <div class="w-20 h-20 mx-auto bg-white/10 rounded-full flex items-center justify-center mb-6 group-hover:bg-brand-gold transition duration-500">
+                        <i data-lucide="rotate-cw" class="w-8 h-8"></i>
+                    </div>
+                    <h3 class="font-bold text-lg mb-2">3. Hand Churning</h3>
+                    <p class="text-sm text-gray-400">Churned bi-directionally to extract Makhan.</p>
+                </div>
+                <div class="group" data-aos="fade-up" data-aos-delay="400">
+                    <div class="w-20 h-20 mx-auto bg-white/10 rounded-full flex items-center justify-center mb-6 group-hover:bg-brand-gold transition duration-500">
+                        <i data-lucide="flame" class="w-8 h-8"></i>
+                    </div>
+                    <h3 class="font-bold text-lg mb-2">4. Slow Fire</h3>
+                    <p class="text-sm text-gray-400">Cooked on wood fire to get golden granules.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="py-20 bg-brand-lightGold/30">
+        <div class="max-w-4xl mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12 text-brand-dark">Why Bibekis stands out?</h2>
+            
+            <div class="bg-white rounded-2xl shadow-card overflow-hidden">
+                <div class="grid grid-cols-3 text-center border-b border-gray-100 bg-gray-50">
+                    <div class="p-6"></div>
+                    <div class="p-6 font-bold text-lg text-brand-gold">Bibekis®</div>
+                    <div class="p-6 font-bold text-gray-400">Others</div>
+                </div>
+                <div class="grid grid-cols-3 text-center border-b border-gray-50 hover:bg-gray-50 transition">
+                    <div class="p-6 font-bold text-left text-gray-700 text-sm">Base Ingredient</div>
+                    <div class="p-6 font-medium text-brand-dark text-sm">Curd (Dahi)</div>
+                    <div class="p-6 text-gray-400 text-sm">Cream (Malai)</div>
+                </div>
+                <div class="grid grid-cols-3 text-center border-b border-gray-50 hover:bg-gray-50 transition">
+                    <div class="p-6 font-bold text-left text-gray-700 text-sm">Method</div>
+                    <div class="p-6 font-medium text-brand-dark text-sm">Hand Churned</div>
+                    <div class="p-6 text-gray-400 text-sm">Machine Processed</div>
+                </div>
+                <div class="grid grid-cols-3 text-center border-b border-gray-50 hover:bg-gray-50 transition">
+                    <div class="p-6 font-bold text-left text-gray-700 text-sm">Nutrients</div>
+                    <div class="p-6 font-medium text-brand-dark text-sm">100% Retained</div>
+                    <div class="p-6 text-gray-400 text-sm">Lost in Heat</div>
+                </div>
+                <div class="grid grid-cols-3 text-center hover:bg-gray-50 transition">
+                    <div class="p-6 font-bold text-left text-gray-700 text-sm">Packaging</div>
+                    <div class="p-6 font-medium text-brand-dark text-sm">Glass Jar</div>
+                    <div class="p-6 text-gray-400 text-sm">Plastic</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="reviews" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-10 gap-4">
+                <div>
+                    <h2 class="text-3xl font-bold text-brand-dark mb-2">Loved by 15,000+ Families</h2>
+                    <p class="text-gray-500">Don't take our word for it.</p>
+                </div>
+                <div class="flex gap-2">
+                    <button class="w-10 h-10 rounded-full border border-gray-200 flex items-center justify-center hover:bg-brand-gold hover:text-white transition"><i data-lucide="arrow-left" class="w-4 h-4"></i></button>
+                    <button class="w-10 h-10 rounded-full border border-gray-200 flex items-center justify-center hover:bg-brand-gold hover:text-white transition"><i data-lucide="arrow-right" class="w-4 h-4"></i></button>
+                </div>
+            </div>
+
+            <div class="flex gap-6 overflow-x-auto no-scrollbar pb-10">
+                <div class="min-w-[350px] bg-white p-8 rounded-2xl border border-gray-100 shadow-hover transition duration-300">
+                    <div class="flex items-center gap-3 mb-4">
+                        <img src="https://randomuser.me/api/portraits/women/44.jpg" class="w-12 h-12 rounded-full object-cover">
+                        <div>
+                            <p class="font-bold text-brand-dark">Simran Kaur</p>
+                            <p class="text-xs text-gray-400">Delhi • Verified Buyer</p>
+                        </div>
+                    </div>
+                    <div class="flex text-brand-gold mb-4 w-4"><i data-lucide="star" class="fill-current"></i><i data-lucide="star" class="fill-current"></i><i data-lucide="star" class="fill-current"></i><i data-lucide="star" class="fill-current"></i><i data-lucide="star" class="fill-current"></i></div>
+                    <p class="text-gray-600 text-sm leading-relaxed">"The purity is evident from the first spoon. The aroma filled my entire kitchen. Being Amritdhaari myself, I trust Bibekis blindly."</p>
+                </div>
+
+                <div class="min-w-[350px] bg-white p-8 rounded-2xl border border-gray-100 shadow-hover transition duration-300">
+                    <div class="flex items-center gap-3 mb-4">
+                        <img src="https://randomuser.me/api/portraits/men/32.jpg" class="w-12 h-12 rounded-full object-cover">
+                        <div>
+                            <p class="font-bold text-brand-dark">Rahul Verma</p>
+                            <p class="text-xs text-gray-400">Mumbai • Verified Buyer</p>
+                        </div>
+                    </div>
+                    <div class="flex text-brand-gold mb-4 w-4"><i data-lucide="star" class="fill-current"></i><i data-lucide="star" class="fill-current"></i><i data-lucide="star" class="fill-current"></i><i data-lucide="star" class="fill-current"></i><i data-lucide="star" class="fill-current"></i></div>
+                    <p class="text-gray-600 text-sm leading-relaxed">"Super fast delivery. I was skeptical about ordering online but the packaging was very secure. The ghee tastes just like home."</p>
+                </div>
+
+                <div class="min-w-[350px] bg-white p-8 rounded-2xl border border-gray-100 shadow-hover transition duration-300">
+                    <div class="flex items-center gap-3 mb-4">
+                        <img src="https://randomuser.me/api/portraits/women/68.jpg" class="w-12 h-12 rounded-full object-cover">
+                        <div>
+                            <p class="font-bold text-brand-dark">Priya Sharma</p>
+                            <p class="text-xs text-gray-400">Bangalore • Verified Buyer</p>
+                        </div>
+                    </div>
+                    <div class="flex text-brand-gold mb-4 w-4"><i data-lucide="star" class="fill-current"></i><i data-lucide="star" class="fill-current"></i><i data-lucide="star" class="fill-current"></i><i data-lucide="star" class="fill-current"></i><i data-lucide="star" class="fill-current"></i></div>
+                    <p class="text-gray-600 text-sm leading-relaxed">"My kids love it on their parathas. It's light on the stomach and very grainy. Will definitely subscribe for monthly delivery."</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 bg-brand-cream border-t border-gray-100">
+        <div class="max-w-3xl mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-10 text-brand-dark">Frequently Asked Questions</h2>
+            <div class="space-y-4">
+                <details class="bg-white p-5 rounded-xl shadow-sm cursor-pointer group">
+                    <summary class="font-bold text-brand-dark flex justify-between items-center list-none">
+                        Is this authentic Bilona Ghee?
+                        <span class="text-brand-gold group-open:rotate-180 transition"><i data-lucide="chevron-down"></i></span>
+                    </summary>
+                    <p class="text-gray-600 mt-4 text-sm leading-relaxed">Yes, absolutely. We strictly follow the Bilona method where milk is first turned into curd, churned by hand to extract butter, and then slow-cooked.</p>
+                </details>
+                <details class="bg-white p-5 rounded-xl shadow-sm cursor-pointer group">
+                    <summary class="font-bold text-brand-dark flex justify-between items-center list-none">
+                        How long does shipping take?
+                        <span class="text-brand-gold group-open:rotate-180 transition"><i data-lucide="chevron-down"></i></span>
+                    </summary>
+                    <p class="text-gray-600 mt-4 text-sm leading-relaxed">We usually dispatch within 24 hours. Delivery takes 2-5 working days depending on your location (Metro cities are faster).</p>
+                </details>
+                <details class="bg-white p-5 rounded-xl shadow-sm cursor-pointer group">
+                    <summary class="font-bold text-brand-dark flex justify-between items-center list-none">
+                        Is COD available?
+                        <span class="text-brand-gold group-open:rotate-180 transition"><i data-lucide="chevron-down"></i></span>
+                    </summary>
+                    <p class="text-gray-600 mt-4 text-sm leading-relaxed">Yes, Cash on Delivery is available for all pin codes across India.</p>
+                </details>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-brand-dark text-white pt-20 pb-10">
+        <div class="max-w-7xl mx-auto px-4 grid md:grid-cols-4 gap-12 border-b border-gray-800 pb-16">
+            <div class="col-span-1 md:col-span-1">
+                <span class="font-serif italic text-2xl font-bold text-white mb-6 block">Bibekis<span class="text-brand-gold">.</span></span>
+                <p class="text-gray-400 text-sm leading-relaxed mb-6">
+                    Reviving the lost heritage of pure, spiritual nutrition. 
+                    Serving families with love and purity since 2015.
+                </p>
+                <div class="flex gap-4">
+                    <a href="#" class="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center hover:bg-brand-gold transition"><i data-lucide="instagram" class="w-5 h-5"></i></a>
+                    <a href="#" class="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center hover:bg-brand-gold transition"><i data-lucide="facebook" class="w-5 h-5"></i></a>
+                    <a href="#" class="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center hover:bg-brand-gold transition"><i data-lucide="youtube" class="w-5 h-5"></i></a>
+                </div>
+            </div>
+
+            <div>
+                <h4 class="text-brand-gold font-bold mb-6 text-sm uppercase tracking-wider">Shop</h4>
+                <ul class="space-y-4 text-sm text-gray-400">
+                    <li><a href="#" class="hover:text-white transition">A2 Desi Ghee (500ml)</a></li>
+                    <li><a href="#" class="hover:text-white transition">A2 Desi Ghee (1L)</a></li>
+                    <li><a href="#" class="hover:text-white transition">Value Combo Packs</a></li>
+                    <li><a href="#" class="hover:text-white transition">Gift Boxes</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h4 class="text-brand-gold font-bold mb-6 text-sm uppercase tracking-wider">Support</h4>
+                <ul class="space-y-4 text-sm text-gray-400">
+                    <li><a href="#" class="hover:text-white transition">Track Order</a></li>
+                    <li><a href="#" class="hover:text-white transition">Shipping Policy</a></li>
+                    <li><a href="#" class="hover:text-white transition">Returns & Refunds</a></li>
+                    <li><a href="#" class="hover:text-white transition">Contact Us</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h4 class="text-brand-gold font-bold mb-6 text-sm uppercase tracking-wider">Newsletter</h4>
+                <p class="text-xs text-gray-400 mb-4">Join our family for exclusive offers and spiritual tips.</p>
+                <div class="flex">
+                    <input type="email" placeholder="Your email" class="bg-white/5 border border-white/10 text-white text-sm px-4 py-3 w-full rounded-l-lg focus:outline-none focus:border-brand-gold">
+                    <button class="bg-brand-gold text-white px-4 font-bold rounded-r-lg hover:bg-white hover:text-brand-dark transition">JOIN</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-4 pt-8 flex flex-col md:flex-row justify-between items-center text-xs text-gray-500">
+            <p>&copy; 2026 Bibekis India. All Rights Reserved.</p>
+            <div class="flex gap-4 mt-4 md:mt-0">
+                <img src="https://cdn-icons-png.flaticon.com/512/196/196578.png" class="h-6 opacity-50 grayscale"> <img src="https://cdn-icons-png.flaticon.com/512/196/196566.png" class="h-6 opacity-50 grayscale"> <img src="https://upload.wikimedia.org/wikipedia/commons/e/e1/UPI-Logo-vector.svg" class="h-6 opacity-50 grayscale"> </div>
+        </div>
+    </footer>
+
+    <div id="sticky-bar" class="fixed bottom-0 left-0 w-full bg-white shadow-[0_-10px_40px_rgba(0,0,0,0.1)] p-4 flex items-center justify-between md:hidden z-50 border-t border-gray-100">
+        <div class="flex flex-col">
+            <span class="text-[10px] text-brand-green font-bold bg-green-50 px-1 rounded w-fit">Save ₹300</span>
+            <div class="flex items-center gap-2">
+                <span class="text-xl font-bold text-brand-dark">₹899</span>
+                <span class="text-xs text-gray-400 line-through">₹1,199</span>
+            </div>
+        </div>
+        <button class="bg-brand-gold text-white px-8 py-3 rounded-xl font-bold shadow-lg hover:bg-orange-700 transition flex items-center gap-2">
+            Add to Cart <i data-lucide="shopping-bag" class="w-4 h-4"></i>
+        </button>
+    </div>
+
+    <script>
+        // Init Icons
+        lucide.createIcons();
+        
+        // Init Animations
+        AOS.init({
+            duration: 800,
+            once: true,
+            offset: 100
+        });
+
+        // Sticky Header Logic
+        const nav = document.querySelector('nav');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                nav.classList.add('shadow-sm');
+            } else {
+                nav.classList.remove('shadow-sm');
+            }
+        });
+    </script>
+</body>
+</html>
